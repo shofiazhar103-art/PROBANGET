@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Data Diri Modern</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+    }
+
+    .profile-card {
+        width: 420px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+        border-radius: 20px;
+        padding: 30px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+        animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .profile-img {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        margin: auto;
+        background: linear-gradient(135deg, #00c6ff, #0072ff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 45px;
+        font-weight: bold;
+        box-shadow: 0 0 20px rgba(0, 198, 255, 0.6);
+    }
+
+    h2 {
+        text-align: center;
+        margin: 15px 0 5px;
+    }
+
+    .subtitle {
+        text-align: center;
+        font-size: 14px;
+        opacity: 0.8;
+        margin-bottom: 25px;
+    }
+
+    .data {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr;
+        row-gap: 12px;
+        font-size: 14px;
+    }
+
+    .label {
+        opacity: 0.7;
+    }
+
+    .value {
+        font-weight: 500;
+    }
+
+    .footer {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 12px;
+        opacity: 0.6;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="profile-card">
+
+    <div class="profile-img">MA</div>
+
+    <h2>Muhammad Azhar</h2>
+    <div class="subtitle"> Calon Pengusaha Sukses Poll</div>
+
+    <div class="data">
+        <div class="label">Tempat Lahir</div>
+        <div class="value">Kartasura</div>
+
+        <div class="label">Tanggal Lahir</div>
+        <div class="value">23 Agustus 2009</div>
+
+        <div class="label">Jenis Kelamin</div>
+        <div class="value">Laki-laki</div>
+
+        <div class="label">Alamat</div>
+        <div class="value">Jawa Tengah, Indonesia</div>
+
+        <div class="label">Email</div>
+        <div class="value">shofiazhar@gmail.com</div>
+
+        <div class="label">No. HP</div>
+        <div class="value">0818935609393</div>
+
+        <div class="label">Pendidikan</div>
+        <div class="value">SMK</div>
+
+        <div class="label">Hobi</div>
+        <div class="value">Bisnis, Trading</div>
+
+        <div class="label">Cita-Cita</div>
+        <div class="value">Memberikan Semua Yang Orang Tua Inginkan</div>
+    </div>
+
+    <div class="footer">
+        © 2025 • Data Diri Digital
+    </div>
+
+</div>
+
+</body>
+</html>
